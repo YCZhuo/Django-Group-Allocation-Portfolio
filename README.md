@@ -1,5 +1,3 @@
-# Django-Group-Allocation-Portfolio
-A Django-based group allocation system featuring automated student grouping, configurable allocation policies, CSV data processing, allocation history and rule validation, developed as a collaborative software engineering project at King's College London.
 
 # Django Group Allocation System — Portfolio
 
@@ -8,6 +6,10 @@ A Django-based group allocation system featuring automated student grouping, con
 A collaborative software engineering project developed at King's College London in 2026.
 
 The system automatically allocates students into groups based on configurable policies, including team size, academic attainment and demographic diversity.
+
+[![Website Homepage](https://github.com/user-attachments/assets/f422309c-e7e4-400c-a52c-055853aea86c)](https://teamdingo.pythonanywhere.com)
+
+**[Visit Live Website](https://teamdingo.pythonanywhere.com)**
 
 ## Key Features
 
@@ -51,10 +53,6 @@ The system validates imported CSV files, identifies missing or inconsistent data
 - HTML and CSS
 - Git and GitHub
 - PythonAnywhere
-
-## Live Demonstration
-
-https://teamdingo.pythonanywhere.com
 
 ## Project Availability
 
